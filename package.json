@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite mascote-gol",
-    "build": "vite build mascote-gol",
+    "build": "vite build mascote-gol --base=/meu-golzinho/",
     "preview": "vite preview"
   },
   "devDependencies": {
