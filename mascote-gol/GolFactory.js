@@ -2,8 +2,8 @@ export function criarGol(estado) {
     return {
         nome: "Golzinho",
         estado: estado,
-        imagemNormal: "/images/gol-normal.png",
-        imagemFeliz: "/images/gol-feliz.png",
-        imagemTriste: "/images/gol-triste.png"
+        imagemNormal: import.meta.env.BASE_URL + "images/gol-normal.png",
+        imagemFeliz: import.meta.env.BASE_URL + "images/gol-feliz.png",
+        imagemTriste: import.meta.env.BASE_URL + "images/gol-triste.png"
     };
 }
