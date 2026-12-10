@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Golzinho</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="jogo">
+
+        <h1>🚗 Meu Golzinho</h1>
+
+        <p class="mensagem" id="mensagem">
+            Oi! Cuida de mim! 💙
+        </p>
+
+        <section class="mascote">
+            <img 
+                id="imagemGol"
+                src="/images/gol-normal.png"
+                alt="Gol quadrado azul"
+            >
+        </section>
+
+        <section class="status">
+
+            <div class="status-item">
+                <div class="status-titulo">
+                    <span>⛽ Combustível</span>
+                    <span id="valorCombustivel">100</span>
+                </div>
+
+                <div class="barra">
+                    <div id="barraCombustivel" class="barra-preenchida"></div>
+                </div>
+            </div>
+
+            <div class="status-item">
+                <div class="status-titulo">
+                    <span>❤️ Humor</span>
+                    <span id="valorHumor">100</span>
+                </div>
+
+                <div class="barra">
+                    <div id="barraHumor" class="barra-preenchida"></div>
+                </div>
+            </div>
+
+            <div class="status-item">
+                <div class="status-titulo">
+                    <span>🔧 Saúde</span>
+                    <span id="valorSaude">100</span>
+                </div>
+
+                <div class="barra">
+                    <div id="barraSaude" class="barra-preenchida"></div>
+                </div>
+            </div>
+
+            <div class="status-item">
+                <div class="status-titulo">
+                    <span>⚡ Energia</span>
+                    <span id="valorEnergia">100</span>
+                </div>
+
+                <div class="barra">
+                    <div id="barraEnergia" class="barra-preenchida"></div>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="acoes">
+
+            <button id="btnAbastecer">
+                ⛽ Abastecer
+            </button>
+
+            <button id="btnCorrer">
+                🏁 Correr
+            </button>
+
+            <button id="btnLavar">
+                🧼 Lavar
+            </button>
+
+            <button id="btnConsertar">
+                🔧 Consertar
+            </button>
+
+            <button id="btnDescansar">
+                😴 Descansar
+            </button>
+
+            <button id="btnMusica">
+                🎵 Música
+            </button>
+
+        </section>
+
+        <section id="gameOver" class="game-over escondido">
+
+    <img src="/images/boom.png" alt="Explosão">
+
+    <h2>GAME OVER</h2>
+
+    <p>Seu Golzinho não aguenta mais...</p>
+
+    <button id="btnReiniciar">
+        🔄 Reiniciar
+    </button>
+
+</section>
+
+    </main>
+
+    <script type="module" src="./script.js"></script>
+    
+</body>
+</html>
